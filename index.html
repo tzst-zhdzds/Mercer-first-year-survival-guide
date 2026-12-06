@@ -1,1 +1,337 @@
-<h1>Mercer First-Year Survival Guide</h1>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A student guide to classes, campus resources, and getting involved during your first year at Mercer's Macon campus.">
+  <title>Mercer First-Year Survival Guide</title>
+
+  <style>
+    :root {
+      --ink: #251a16;
+      --muted: #605044;
+      --orange: #a53c14;
+      --light-orange: #ffd7bf;
+      --paper: #fbf6ee;
+      --card: #fffcf8;
+      --border: #e5d9cc;
+      --dark: #292019;
+      font-family: system-ui, "Segoe UI", sans-serif;
+      line-height: 1.6;
+      color: var(--ink);
+      background: var(--paper);
+    }
+
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    h1, h2, p, figure, ul, ol, dl, dd { margin: 0; }
+    h1, h2 { font-family: Georgia, serif; line-height: 1.1; }
+    a { color: var(--orange); text-underline-offset: 0.2em; }
+    a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+
+    .wrap {
+      width: min(72rem, calc(100% - 2rem));
+      margin-inline: auto;
+    }
+
+    .skip-link {
+      position: absolute;
+      top: 0;
+      left: 1rem;
+      transform: translateY(-120%);
+      padding: 0.5rem 1rem;
+      background: var(--card);
+    }
+
+    .skip-link:focus { transform: translateY(0); }
+
+    .hero {
+      color: var(--paper);
+      background: var(--dark);
+    }
+
+    .hero-layout {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      align-items: center;
+      gap: clamp(2rem, 5vw, 5rem);
+      padding-block: clamp(2.5rem, 7vw, 5.75rem);
+    }
+
+    .campus {
+      margin-bottom: 1rem;
+      color: var(--light-orange);
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      max-width: 14ch;
+      font-size: clamp(2.6rem, 5.5vw, 5rem);
+      letter-spacing: -0.04em;
+    }
+
+    .intro {
+      max-width: 38ch;
+      margin-top: 1rem;
+      color: #eedfd2;
+      font-size: 1.12rem;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 1.4rem;
+      padding: 0.65rem 1rem;
+      border-radius: 0.4rem;
+      background: var(--light-orange);
+      color: var(--ink);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .button:hover { background: #ffe6d7; }
+
+    .campus-photo {
+      display: block;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      border-radius: 0.85rem;
+      background: #68503a;
+    }
+
+    figcaption {
+      margin-top: 0.5rem;
+      color: #eedfd2;
+      font-size: 0.82rem;
+    }
+
+    figcaption a { color: inherit; }
+
+    nav {
+      border-bottom: 1px solid var(--border);
+      background: var(--card);
+    }
+
+    nav ul, .members {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.25rem 1.25rem;
+      padding: 0;
+      list-style: none;
+    }
+
+    nav ul { padding-block: 0.65rem; }
+
+    nav a {
+      display: block;
+      padding-block: 0.4rem;
+      font-weight: 650;
+      text-decoration: none;
+    }
+
+    nav a:hover { text-decoration: underline; }
+
+    .guide-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.25rem;
+      padding-block: clamp(2rem, 4vw, 3.5rem);
+    }
+
+    .card {
+      scroll-margin-top: 1rem;
+      padding: clamp(1.25rem, 3vw, 2rem);
+      border: 1px solid var(--border);
+      border-radius: 0.8rem;
+      background: var(--card);
+    }
+
+    .card:target {
+      outline: 2px solid var(--orange);
+      outline-offset: 3px;
+    }
+
+    .card h2 {
+      margin-bottom: 1rem;
+      font-size: clamp(1.65rem, 3vw, 2.15rem);
+    }
+
+    .card ul, .card ol { padding-left: 1.25rem; }
+    .card li + li { margin-top: 0.65rem; }
+    .card li::marker { color: var(--orange); }
+    .card li, .card dd, .example { color: var(--muted); }
+    .card strong, .card dt { color: var(--ink); }
+    .card dt { font-weight: 700; }
+
+    .item + .item {
+      margin-top: 0.75rem;
+      padding-top: 0.75rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .example {
+      margin-top: 1rem;
+      padding: 0.65rem 0.85rem;
+      border-left: 3px solid var(--orange);
+      background: #faeee3;
+    }
+
+    .example strong { display: block; }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding-block: 1.75rem 2.5rem;
+    }
+
+    .footer-layout {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    footer h2 {
+      margin-bottom: 0.5rem;
+      font-size: 1.45rem;
+    }
+
+    @media (max-width: 48rem) {
+      .hero-layout, .guide-grid { grid-template-columns: 1fr; }
+      .campus-photo { aspect-ratio: 16 / 9; }
+    }
+  </style>
+</head>
+
+<body id="top">
+  <a class="skip-link" href="#guide">Skip to the guide</a>
+
+  <header class="hero">
+    <div class="wrap hero-layout">
+      <div>
+        <p class="campus">Mercer University &middot; Macon campus</p>
+        <h1>First-Year Survival Guide</h1>
+        <p class="intro">Build a study routine, find support, and get involved during your first year at Mercer.</p>
+        <a class="button" href="#resources">Find campus resources</a>
+      </div>
+
+      <figure>
+        <img class="campus-photo"
+             src="https://upload.wikimedia.org/wikipedia/commons/6/62/Macon_%2823271576471%29.jpg"
+             alt="Knight Hall at Mercer University">
+        <figcaption>
+          Knight Hall &middot;
+          <a href="https://commons.wikimedia.org/wiki/File:Macon_(23271576471).jpg">Photo by Brandon Dolley</a>
+        </figcaption>
+      </figure>
+    </div>
+  </header>
+
+  <nav aria-label="Guide topics">
+    <div class="wrap">
+      <ul>
+        <li><a href="#academics">Academics</a></li>
+        <li><a href="#resources">Campus resources</a></li>
+        <li><a href="#time">Time management</a></li>
+        <li><a href="#involvement">Get involved</a></li>
+        <li><a href="#wellness">Wellness</a></li>
+        <li><a href="#challenges">Common challenges</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="wrap guide-grid" id="guide">
+    <section class="card" id="academics">
+      <h2>Academic success strategies</h2>
+      <ul>
+        <li><strong>Read the syllabus in week one.</strong> Find the grading breakdown, exam dates, late-work policy, and office hours for each class.</li>
+        <li><strong>Practice from memory.</strong> Close your notes and solve a problem or explain the main idea out loud. Check your work and revisit the parts you missed.</li>
+        <li><strong>Bring a specific question to office hours.</strong> Show what you tried and point to the step that confused you. For a class like calculus, bring a worked problem so you can talk through it together.</li>
+      </ul>
+    </section>
+
+    <section class="card" id="resources">
+      <h2>Campus resources</h2>
+      <dl>
+        <div class="item">
+          <dt><a href="https://arc.mercer.edu/tutoring-programs/">Academic Resource Center (ARC)</a></dt>
+          <dd>Use free drop-in tutoring for subjects such as math, writing, and science. Check the Macon schedule for your course before heading over.</dd>
+        </div>
+        <div class="item">
+          <dt><a href="https://libraries.mercer.edu/index.php/university-libraries/tarver-library/">Jack Tarver Library</a></dt>
+          <dd>Find a place to study or get help starting a research assignment through <a href="https://libraries.mercer.edu/index.php/ask-a-librarian/">Ask a Librarian</a>.</dd>
+        </div>
+        <div class="item">
+          <dt><a href="https://aas.mercer.edu/">Academic and Advising Services</a></dt>
+          <dd>Find advising resources for choosing classes and preparing for registration.</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="card" id="time">
+      <h2>Time management tips</h2>
+      <ol>
+        <li>Put due dates from Canvas and your syllabi into one calendar. Spend 15 minutes each Sunday checking the next two weeks.</li>
+        <li>Break major assignments into tasks you can finish in one sitting. Give each task its own time slot.</li>
+        <li>Leave an open block each week for work that runs long or needs a second pass.</li>
+      </ol>
+      <p class="example">
+        <strong>A paper due Friday</strong>
+        Find sources Monday, outline Tuesday, draft Wednesday, and revise Thursday.
+      </p>
+    </section>
+
+    <section class="card" id="involvement">
+      <h2>Involvement opportunities</h2>
+      <ul>
+        <li><strong>Try a club meeting.</strong> Browse <a href="https://campuslife.mercer.edu/macon/student-orgs/">Macon student organizations</a> and attend a meeting that fits your interests or major.</li>
+        <li><strong>Volunteer in Macon.</strong> Explore <a href="https://campuslife.mercer.edu/macon/student-programming/merserve/">MerServe</a> or use <a href="https://campuslife.mercer.edu/macon/community-engagement/bearpulse.cfm">BearPulse</a> to find a service event.</li>
+        <li><strong>Choose a commitment you can keep.</strong> Try one recurring activity for a few weeks and see how it fits around your classes.</li>
+      </ul>
+    </section>
+
+    <section class="card" id="wellness">
+      <h2>Wellness recommendations</h2>
+      <ul>
+        <li><strong>Build in the basics.</strong> Keep a regular sleep schedule, make time for meals, and take a short walk or stretch between long study sessions.</li>
+        <li><strong>Make time to connect.</strong> Set up a weekly meal with a classmate or a call with someone from home.</li>
+        <li><strong>Know where to get support.</strong> If stress, loneliness, or homesickness starts affecting your daily routine, check <a href="https://counseling.mercer.edu/macon/">Macon Counseling &amp; Psychological Services (CAPS)</a> for appointment information.</li>
+      </ul>
+    </section>
+
+    <section class="card" id="challenges">
+      <h2>Advice for overcoming challenges</h2>
+      <dl>
+        <div class="item">
+          <dt>After a low exam grade</dt>
+          <dd>Sort missed questions by cause. Review one topic in office hours or at the ARC, then redo a similar problem on your own.</dd>
+        </div>
+        <div class="item">
+          <dt>When you fall behind</dt>
+          <dd>List what is overdue and what is due next. Ask your instructor about your options for missed work and pick one task to start today.</dd>
+        </div>
+        <div class="item">
+          <dt>When it is hard to meet people</dt>
+          <dd>Ask a classmate to review before a quiz or return to the same club meeting a few times. Seeing the same people regularly makes it easier to start a conversation.</dd>
+        </div>
+      </dl>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-layout">
+      <div>
+        <h2>Group members</h2>
+        <!-- Replace these placeholders. Add a third <li> if your group has three members. -->
+        <ul class="members">
+          <li>[Full name 1]</li>
+          <li>[Full name 2]</li>
+        </ul>
+      </div>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>
